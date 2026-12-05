@@ -1,0 +1,41 @@
+# Microsoft ハイブリッド・セキュリティ資格クイズ
+
+> 「Microsoft ハイブリッド・セキュリティ資格クイズ」は、全180問を収録したブラウザで遊べる無料のクイズサイトです。会員登録やアプリのインストールは不要で、スマートフォン・パソコンのどちらからでもすぐに挑戦できます。Windows Server Hybrid Administrator Associate、MS-900、SC-200、SC-300、SC-100の対策クイズ。総数180問から50問ランダム出題。重複なし・自動で次の問題へ進みます。
+
+- 収録問題数: 180問
+- 形式: 選択式クイズ（ブラウザで動作・無料・登録不要）
+
+## ページ
+
+- [Microsoft ハイブリッド・セキュリティ資格クイズ](https://windows365.vercel.app/): Windows Server Hybrid Administrator Associate、MS-900、SC-200、SC-300、SC-100の対策クイズ。総数180問から50問ランダム出題。重複なし・自動で次の問題へ進みます。
+
+## 例題
+
+- Q. Microsoft 365に含まれる代表的なクラウド型メールサービスは（確認1）？
+  - 選択肢: Exchange Online / SharePoint Serverのみ / Azure Firewall / Windows Server Backup
+  - 正解: Exchange Online
+- Q. ユーザーIDとアクセス管理の基盤になるクラウドサービスは（確認1）？
+  - 選択肢: Microsoft Entra ID / Exchange Transport Ruleのみ / PowerPoint Online / Azure Storage Explorer
+  - 正解: Microsoft Entra ID
+- Q. 個人用クラウドストレージとして使うMicrosoft 365サービスは（確認2）？
+  - 選択肢: Microsoft Sentinel / Windows Admin Center / Azure Monitor / OneDrive for Business
+  - 正解: OneDrive for Business
+- Q. Microsoft 365 Appsに含まれる代表的なアプリは（確認2）？
+  - 選択肢: SQL Server Agentのみ / Word・Excel・PowerPoint / Active Directory Users and Computersのみ / Hyper-V Managerのみ
+  - 正解: Word・Excel・PowerPoint
+- Q. クラウド利用で初期投資を抑え月額利用しやすい考え方は（確認3）？
+  - 選択肢: オンプレ専用化 / 運用費モデル（OpEx） / 手動運用のみ / 設備投資固定化（CapEx）のみ
+  - 正解: 運用費モデル（OpEx）
+
+## よくある質問
+
+- 「Microsoft ハイブリッド・セキュリティ資格クイズ」は無料で使えますか？
+  - はい。すべての問題を無料で解けます。会員登録やアプリのインストールも必要ありません。
+- 問題は何問ありますか？
+  - 全180問を収録しています（5つの問題セット）。
+- スマートフォンでも解けますか？
+  - はい。スマートフォン・タブレット・パソコンのブラウザに対応しています。
+
+最終更新: 2026-12-05
+
+<!-- aio-generated -->
